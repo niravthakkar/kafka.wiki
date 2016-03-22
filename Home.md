@@ -11,7 +11,7 @@ _ii) A directory `/<source_root>/` will be referred to in these instructions, th
 
     On RHEL 7.1 systems
     ```shell
-    sudo yum install git wget unzip java-1.7.1-ibm-devel
+    sudo yum install git wget unzip java-1.7.0-openjdk-devel.s390x
     ```
     On RHEL 6.6 systems
     ```shell
@@ -19,7 +19,7 @@ _ii) A directory `/<source_root>/` will be referred to in these instructions, th
     ```
     On SLES 12 systems
     ```shell
-    sudo zypper install git wget unzip java-1_7_1-ibm-devel
+    sudo zypper install git wget unzip java-1_7_0-openjdk-devel
     ```
     On SLES 11 systems
     ```shell
@@ -72,9 +72,12 @@ _ii) A directory `/<source_root>/` will be referred to in these instructions, th
 
         export JAVA_HOME=/etc/alternatives/java_sdk_ibm
 
-    For RHEL 7 and SLES 12
+    For SLES 12
 
-        export JAVA_HOME=/etc/alternatives/java_sdk
+        export JAVA_HOME=/usr/lib64/jvm/java-1.7.0-openjdk-1.7.0
+
+    For RHEL 7 
+        export JAVA_HOME=/usr/lib/jvm/java-1.7.0-openjdk
     ```
     Now setup gradle and build the jar files
     ```shell
