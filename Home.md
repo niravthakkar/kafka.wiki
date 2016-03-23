@@ -19,7 +19,7 @@ _ii) A directory `/<source_root>/` will be referred to in these instructions, th
     ```
     On SLES 12 systems
     ```shell
-    sudo zypper install git wget unzip java-1_7_0-openjdk-devel
+    sudo zypper install git wget unzip java-1_7_1-ibm-devel
     ```
     On SLES 11 systems
     ```shell
