@@ -53,7 +53,7 @@ _ii) A directory `/<source_root>/` will be referred to in these instructions, th
     ```shell
     vi build.gradle
     ```
-    Update the snappy-java version to be `1.1.2` rather than `1.1.1.6` it is as default 
+    Update the snappy-java version to be `1.1.2` rather than `1.1.1.7` it is as default 
     ```gradle
     project(':clients') {
       archivesBaseName = "kafka-clients"
