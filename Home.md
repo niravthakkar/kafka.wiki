@@ -105,7 +105,7 @@ _ii) A directory `/<source_root>/` will be referred to in these instructions, th
 
     Apache Kafka provides a quickstart guide, this has a simple example that is replicated below (with a small patch), head to [kafka.apache.org](https://kafka.apache.org/08/quickstart.html) for the guide.
     
-    1. Update the `-X` options
+    1. Update the `-X` options (Only for RHEL-6 and SLES-11)
     
         ```shell
         cd /<source_root>/kafka/
