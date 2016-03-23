@@ -61,7 +61,7 @@ _ii) A directory `/<source_root>/` will be referred to in these instructions, th
 
     dependencies {
         compile "$slf4japi"
-        compile 'org.xerial.snappy:snappy-java:1.1.1.7'
+        compile 'org.xerial.snappy:snappy-java:1.1.2'
         compile 'net.jpountz.lz4:lz4:1.2.0'
 
     ```
