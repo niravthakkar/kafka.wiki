@@ -9,13 +9,9 @@ _ii) A directory `/<source_root>/` will be referred to in these instructions, th
 
 1. Install the build time dependencies
 
-    On RHEL 7.1 systems
+    On RHEL 6.6 and RHEL 7.1 systems
     ```shell
-    sudo yum install git wget unzip java-1.7.0-openjdk-devel.s390x
-    ```
-    On RHEL 6.6 systems
-    ```shell
-    sudo yum install git wget unzip java-1.7.1-ibm-devel
+    sudo yum install git wget unzip java-1.7.1-ibm-devel.s390x
     ```
     On SLES 12 systems
     ```shell
@@ -70,12 +66,9 @@ _ii) A directory `/<source_root>/` will be referred to in these instructions, th
 
     Set the `JAVA_HOME` environment variable to:
     ```shell
-    For RHEL 6 SLES 11 and SLES 12
 
         export JAVA_HOME=/etc/alternatives/java_sdk_ibm
 
-    For RHEL 7 
-        export JAVA_HOME=/usr/lib/jvm/java-1.7.0-openjdk
     ```
     Now setup gradle and build the jar files
     ```shell
@@ -103,7 +96,7 @@ _ii) A directory `/<source_root>/` will be referred to in these instructions, th
 
     Apache Kafka provides a quickstart guide, this has a simple example that is replicated below (with a small patch), head to [kafka.apache.org](https://kafka.apache.org/08/quickstart.html) for the guide.
     
-    1. Update the `-X` options (Only for RHEL-6, SLES-11 and SLES-12)
+    1. Update the `-X` options
     
         ```shell
         cd /<source_root>/kafka/
