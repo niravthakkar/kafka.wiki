@@ -68,13 +68,9 @@ _ii) A directory `/<source_root>/` will be referred to in these instructions, th
 
     Set the `JAVA_HOME` environment variable to:
     ```shell
-    For RHEL 6 and SLES 11
+    For RHEL 6 SLES 11 and SLES 12
 
         export JAVA_HOME=/etc/alternatives/java_sdk_ibm
-
-    For SLES 12
-
-        export JAVA_HOME=/usr/lib64/jvm/java-1.7.0-openjdk-1.7.0
 
     For RHEL 7 
         export JAVA_HOME=/usr/lib/jvm/java-1.7.0-openjdk
