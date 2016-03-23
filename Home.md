@@ -56,12 +56,14 @@ _ii) A directory `/<source_root>/` will be referred to in these instructions, th
     Update the snappy-java version to be `1.1.2` rather than `1.1.1.7` it is as default 
     ```gradle
     project(':clients') {
-      archivesBaseName = "kafka-clients"
-      
-      dependencies {
-        compile "org.slf4j:slf4j-api:1.7.6"
-        compile 'org.xerial.snappy:snappy-java:1.1.2'
+        apply plugin: 'checkstyle'
+        archivesBaseName = "kafka-clients"
+
+    dependencies {
+        compile "$slf4japi"
+        compile 'org.xerial.snappy:snappy-java:1.1.1.7'
         compile 'net.jpountz.lz4:lz4:1.2.0'
+
     ```
    
 6. Configure Java and run the gradle build process
