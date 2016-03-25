@@ -82,15 +82,7 @@ _ii) A directory `/<source_root>/` will be referred to in these instructions, th
     gradle test
     ```
 
-    We are currently expecting to see 2 failures out of 286 as follows:
-    ```
-    kafka.api.ProducerFailureHandlingTest > testNotEnoughReplicasAfterBrokerShutdown FAILED
-        org.scalatest.junit.JUnitTestFailedError: Expected NotEnoughReplicasException when producing to topic with fewer brokers than min.insync.replicas
-    
-    kafka.admin.DeleteTopicTest > testDeleteTopicWithCleaner FAILED
-        java.lang.OutOfMemoryError: Java heap space
-    ```
-    _**Note:** These two issues are not Linux on z Systems specific, they are also present on x86 platforms. Occasionally additional tests will fail, but re-running will normally resolve them - test stability issues have been reported [here](https://issues.apache.org/jira/browse/KAFKA-1970)_
+    _**Note:** Occasionally tests will fail,but re-running will normally resolve them - These issues are not Linux on z Systems specific, they are also present on x86 platforms. Test stability issues have been reported [here](https://issues.apache.org/jira/browse/KAFKA-1970)_
 
 8. **Optionally** use the example scripts to run a single server
 
