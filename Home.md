@@ -67,7 +67,7 @@ _ii) A directory `/<source_root>/` will be referred to in these instructions, th
     Set the `JAVA_HOME` environment variable to:
     ```shell
 
-        export JAVA_HOME=/etc/alternatives/java_sdk_ibm
+    export JAVA_HOME=/etc/alternatives/java_sdk_ibm
 
     ```
     Now setup gradle and build the jar files
